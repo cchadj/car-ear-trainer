@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0b0f14"/>
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+    <g fill="none" stroke-linecap="round" stroke-width="30">
+      <path d="M150 330 V182" stroke="#f4b740"/>
+      <path d="M220 330 V132" stroke="#f4b740" opacity="0.55"/>
+      <path d="M290 330 V222" stroke="#f4b740"/>
+      <path d="M360 330 V162" stroke="#f4b740" opacity="0.55"/>
+    </g>
+    <path d="M112 392 H400" stroke="#e8edf2" stroke-width="18" stroke-linecap="round" opacity="0.85"/>
+  </g>
+</svg>
